@@ -679,7 +679,7 @@
         <a href="/servicios/cirugia-de-columna-tijuana.html">Ver cirugía de columna en Tijuana</a>
       </div>
       <div class="card">
-        <p><strong>Compresión nerviosa.</strong> Valoración de dolor, diagnostico y tratamiento cuando existe dolor, hormigueo, adormecimiento o debilidad relacionados con compresión de nervios.</p>
+        <p><strong>Compresión nerviosa.</strong> Valoración de dolor, diagnóstico y tratamiento cuando existe dolor, hormigueo, adormecimiento o debilidad relacionados con compresión de nervios.</p>
         <a href="/servicios/compresion-nerviosa-tratamiento-tijuana.html">Ver tratamiento de compresión nerviosa</a>
       </div>
       <div class="card">
@@ -687,11 +687,11 @@
         <a href="/servicios/dolor-espalda-cronico-tijuana.html">Ver evaluación de dolor de espalda crónico</a>
       </div>
       <div class="card">
-        <p><strong>Tumor cerebral.</strong> Valoración y tratamiento de tumores cerebrales en adultos según cada caso clínco. Revisión especializada de estudios y opciones de tratamiento para lesiones cerebrales en adultos.</p>
+        <p><strong>Tumor cerebral.</strong> Valoración y tratamiento de tumores cerebrales en adultos según cada caso clínico. Revisión especializada de estudios y opciones de tratamiento para lesiones cerebrales en adultos.</p>
         <a href="/servicios/tumor-cerebral-tijuana.html">Ver tratamiento de tumor cerebral</a>
       </div>
       <div class="card">
-        <p><strong>Microcirugía de columna.</strong> Tecnicas neuroquirúrgicas enfocadas en presición, seguridad y menor afectación tisular. Enfoque neuroquirúrgico de precisión para ciertos problemas de columna seleccionados.</p>
+        <p><strong>Microcirugía de columna.</strong> Técnicas neuroquirúrgicas enfocadas en precisión, seguridad y menor afectación tisular. Enfoque neuroquirúrgico de precisión para ciertos problemas de columna seleccionados.</p>
         <a href="/servicios/microcirugia-columna-tijuana.html">Ver microcirugía de columna</a>
       </div>
       <div class="card">
@@ -774,7 +774,7 @@
             </p>
 
             <div class="ctaRow">
-              <a class="btn primary" href="https://www.doctoralia.com.mx/perfil/jose-manuel-segovia-y-galindo">Agendar en calendario</a>
+              <a class="btn primary" href="https://www.doctoralia.com.mx/perfil/jose-manuel-segovia-y-galindo">Agendar en Doctoralia</a>
               <a class="btn ghost" href="tel:+526646351809">Llámanos hoy para agendar tu cita</a>
             </div>
 
@@ -838,6 +838,18 @@
     <a id="dr-assistant-phone" href="tel:+526646351809" hidden>Llamar al 664 635 1809</a>
   </div>
   <script defer src="/assets/js/assistant-loader.js"></script>
+  <script>
+    document.addEventListener('click', function (event) {
+      const link = event.target.closest('a[href]:not([onclick])');
+      if (!link || typeof window.gtag !== 'function') return;
+
+      if (link.protocol === 'tel:' && link.pathname === '+526646351809') {
+        window.gtag('event', 'click_call', { event_category: 'contact', event_label: 'telefono' });
+      } else if (link.hostname === 'www.doctoralia.com.mx') {
+        window.gtag('event', 'click_doctoralia', { event_category: 'contact' });
+      }
+    });
+  </script>
 </body>
 </html>
 

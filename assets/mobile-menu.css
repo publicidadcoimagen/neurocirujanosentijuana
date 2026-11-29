@@ -22,3 +22,20 @@
   header .nav > #site-navigation ul { display: grid; gap: 0; }
   header .nav > #site-navigation a { display: block; padding: 10px 4px; }
 }
+
+@media (max-width: 920px) {
+  header .nav > [data-menu-toggle]:not([hidden]) {
+    color: #101a36;
+    background: #fff;
+    border-color: #d9dee6;
+  }
+  header .nav > #site-navigation {
+    max-height: min(65vh, 28rem);
+    overscroll-behavior: contain;
+  }
+  header .nav > #site-navigation a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+  }
+}

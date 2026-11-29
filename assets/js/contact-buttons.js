@@ -15,11 +15,15 @@ document.addEventListener("DOMContentLoaded", function () {
   onclick="gtag('event','click_call',{'event_category':'contact','event_label':'telefono'});"
   style="
     position:fixed;
-    bottom:80px;
+    bottom:max(16px, env(safe-area-inset-bottom));
     ${sidePosition}
-    background:#0A84FF;
+    background:#28557d;
     color:white;
-    padding:12px 16px;
+    display:inline-flex;
+    align-items:center;
+    min-height:44px;
+    padding:0 14px;
+    font-size:14px;
     border-radius:50px;
     font-weight:bold;
     text-decoration:none;
@@ -30,28 +34,7 @@ document.addEventListener("DOMContentLoaded", function () {
   Llamar
   </a>
 
-  <!-- BOTÓN WHATSAPP -->
-  <a href="https://wa.me/15559404497"
-  target="_blank"
-  onclick="gtag('event','click_whatsapp',{'event_category':'contact','event_label':'whatsapp'});"
-  style="
-    position:fixed;
-    bottom:20px;
-    ${sidePosition}
-    background:#25D366;
-    color:white;
-    padding:12px 16px;
-    border-radius:50px;
-    font-weight:bold;
-    text-decoration:none;
-    box-shadow:0 4px 12px rgba(0,0,0,0.3);
-    z-index:9999;
-    font-family:Arial,sans-serif;
-  ">
-  WhatsApp
-  </a>
-
-  `;
+`;
 
   document.body.insertAdjacentHTML("beforeend", buttons);
 

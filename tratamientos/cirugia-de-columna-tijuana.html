@@ -71,8 +71,8 @@
   <style>
     body{
       font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
-      background:#00002E;
-      color:#fff;
+      background:var(--bg, #f7f4ed);
+      color:var(--text, #101a36);
       margin:0;
     }
     .container{
@@ -84,9 +84,9 @@
     h2{margin-top:32px}
     p, li{
       line-height:1.7;
-      color:rgba(255,255,255,.85);
+      color:var(--muted, #40516b);
     }
-    a{color:#48A8E2}
+    a{color:var(--brand2, #28557d)}
     .btn{
       display:inline-block;
       background:#F2B42D;
@@ -98,14 +98,14 @@
       text-decoration:none;
     }
     .card{
-      background:rgba(0,0,46,.92);
+      background:var(--card, #fff);
       border-radius:16px;
       padding:20px;
       border:1px solid rgba(255,255,255,.12);
       margin-top:18px;
     }
   </style>
-  <link rel="stylesheet" href="/assets/interior-design.css">
+  <link rel="stylesheet" href="/assets/interior-design.css?v=contrast-20261202">
 <link rel="stylesheet" href="/assets/mobile-menu.css">
 <script src="/assets/js/mobile-menu.js" defer></script>
 </head>
